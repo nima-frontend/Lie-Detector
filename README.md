@@ -31,8 +31,9 @@ Run the CLI (jar created in target):
 ```bash
 java -cp target/liedetection-1.0-SNAPSHOT.jar com.example.liedetection.LieRuleManager
 ```
+## Automatic build & run
 
-or simply Type:
+simply Type:
 
 ```bash
 ./compile-run.sh
