@@ -33,7 +33,7 @@ java -cp target/liedetection-1.0-SNAPSHOT.jar com.example.liedetection.LieRuleMa
 ```
 ## Automatic build & run
 
-simply Type:
+Simply type:
 
 ```bash
 ./compile-run.sh
