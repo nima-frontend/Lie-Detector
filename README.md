@@ -32,6 +32,11 @@ Run the CLI (jar created in target):
 java -cp target/liedetection-1.0-SNAPSHOT.jar com.example.liedetection.LieRuleManager
 ```
 
+or simply Type:
+
+```bash
+./compile-run.sh
+```
 ## Commands
 
 - `--list` or `-l` — List all available rules and exit
