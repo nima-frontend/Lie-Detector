@@ -1,0 +1,429 @@
+[
+  {
+    "id": 1,
+    "name": "Mismatched words and body language",
+    "keywords": [
+      {"word": "mismatch", "weight": 1.0},
+      {"word": "inconsistent", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Excessive eye contact compared to baseline",
+    "keywords": [
+      {"word": "eye contact", "weight": 1.0},
+      {"word": "excessive", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Avoiding eye contact when normally comfortable",
+    "keywords": [
+      {"word": "avoid", "weight": 1.0},
+      {"word": "eye contact", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Rapid blinking or abrupt change in blink rate",
+    "keywords": [
+      {"word": "blink", "weight": 1.0},
+      {"word": "rapid", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Touching or covering the mouth while speaking",
+    "keywords": [
+      {"word": "mouth", "weight": 1.0},
+      {"word": "cover", "weight": 0.8},
+      {"word": "touch", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Pulling at the ear or earlobe during explanation",
+    "keywords": [
+      {"word": "ear", "weight": 1.0},
+      {"word": "pull", "weight": 0.8},
+      {"word": "earlobe", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Stroking the neck or rubbing the neck area",
+    "keywords": [
+      {"word": "neck", "weight": 1.0},
+      {"word": "rub", "weight": 0.8},
+      {"word": "stroke", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Firm jaw set or clenching while answering",
+    "keywords": [
+      {"word": "jaw", "weight": 1.0},
+      {"word": "clench", "weight": 0.8},
+      {"word": "firm", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Fidgeting hands, fingers tapping, or playing with hair",
+    "keywords": [
+      {"word": "fidget", "weight": 1.0},
+      {"word": "hand", "weight": 0.8},
+      {"word": "tap", "weight": 0.7},
+      {"word": "hair", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Feet pointing toward exit or turned away from interlocutor",
+    "keywords": [
+      {"word": "foot", "weight": 1.0},
+      {"word": "point", "weight": 0.8},
+      {"word": "exit", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Crossed arms or legs suddenly when topic shifts",
+    "keywords": [
+      {"word": "cross", "weight": 1.0},
+      {"word": "arm", "weight": 0.8},
+      {"word": "leg", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Shrinking posture / shoulders hunching inward",
+    "keywords": [
+      {"word": "shrinking", "weight": 1.0},
+      {"word": "shoulder", "weight": 0.8},
+      {"word": "hunch", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Mirroring stops or becomes unusual mid-conversation",
+    "keywords": [
+      {"word": "mirror", "weight": 1.0},
+      {"word": "stop", "weight": 0.8},
+      {"word": "unusual", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Too many gestures or too few gestures compared to baseline",
+    "keywords": [
+      {"word": "gesture", "weight": 1.0},
+      {"word": "too many", "weight": 0.7},
+      {"word": "too few", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Hands behind back or hidden under table when asked direct question",
+    "keywords": [
+      {"word": "hand", "weight": 1.0},
+      {"word": "hidden", "weight": 0.8},
+      {"word": "back", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Elevated pitch of voice when making a statement",
+    "keywords": [
+      {"word": "voice", "weight": 1.0},
+      {"word": "pitch", "weight": 1.0},
+      {"word": "elevate", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Sudden change in voice volume",
+    "keywords": [
+      {"word": "voice", "weight": 1.0},
+      {"word": "volume", "weight": 0.8},
+      {"word": "sudden", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Using fillers more than usual when responding",
+    "keywords": [
+      {"word": "um", "weight": 1.0},
+      {"word": "uh", "weight": 1.0},
+      {"word": "like", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Repeating the question before answering",
+    "keywords": [
+      {"word": "repeat", "weight": 1.0},
+      {"word": "question", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Providing overly specific or memorized details",
+    "keywords": [
+      {"word": "specific", "weight": 1.0},
+      {"word": "memorized", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Changing story details when retelling the narrative",
+    "keywords": [
+      {"word": "change", "weight": 1.0},
+      {"word": "story", "weight": 0.8},
+      {"word": "detail", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Using distancing language",
+    "keywords": [
+      {"word": "they", "weight": 1.0},
+      {"word": "person", "weight": 0.8},
+      {"word": "not I", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Covering one’s face when talking about sensitive topic",
+    "keywords": [
+      {"word": "face", "weight": 1.0},
+      {"word": "cover", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Dry or pursed lips, lip biting when questioned",
+    "keywords": [
+      {"word": "lip", "weight": 1.0},
+      {"word": "bite", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Flush of the face or sudden skin color change under stress",
+    "keywords": [
+      {"word": "flush", "weight": 1.0},
+      {"word": "color", "weight": 0.8},
+      {"word": "stress", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Body turning slightly away while continuing verbal engagement",
+    "keywords": [
+      {"word": "turn", "weight": 1.0},
+      {"word": "away", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Nod yes while saying no or shake head no while saying yes",
+    "keywords": [
+      {"word": "nod", "weight": 1.0}, 
+      {"word": "yes", "weight": 0.9},
+      {"word": "no", "weight": 0.9}
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Rapid shifting in seating position",
+    "keywords": [
+      {"word": "shift", "weight": 1.0},
+      {"word": "seat", "weight": 0.8},
+      {"word": "adjust", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Reduced illustrators gestures",
+    "keywords": [
+      {"word": "gesture", "weight": 1.0},
+      {"word": "reduce", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Self-soothing gestures",
+    "keywords": [
+      {"word": "self-soothing", "weight": 1.0},
+      {"word": "rub", "weight": 0.8},
+      {"word": "hug", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Foot/floor tapping or repeated leg movement",
+    "keywords": [
+      {"word": "tap", "weight": 1.0},
+      {"word": "leg", "weight": 0.8},
+      {"word": "foot", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Too much smile or too long smile in inappropriate moment",
+    "keywords": [
+      {"word": "smile", "weight": 1.0},
+      {"word": "excessive", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Blink suppression then burst of blinks",
+    "keywords": [
+      {"word": "blink", "weight": 1.0},
+      {"word": "burst", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Gaze directed to one side or up while thinking",
+    "keywords": [
+      {"word": "gaze", "weight": 1.0},
+      {"word": "look up", "weight": 0.8},
+      {"word": "side", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Inconsistent facial expression",
+    "keywords": [
+      {"word": "expression", "weight": 1.0},
+      {"word": "inconsistent", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Voice clears throat, gulping, swallowing hard",
+    "keywords": [
+      {"word": "throat", "weight": 1.0},
+      {"word": "gulp", "weight": 0.8},
+      {"word": "swallow", "weight": 0.7}
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Hands in pockets or hidden",
+    "keywords": [
+      {"word": "hand", "weight": 1.0},
+      {"word": "pocket", "weight": 0.8},
+      {"word": "hide", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Re-introducing a subject or question",
+    "keywords": [
+      {"word": "repeat", "weight": 1.0},
+      {"word": "reintroduce", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Quicker breathing or visible inhale/exhale",
+    "keywords": [
+      {"word": "breath", "weight": 1.0},
+      {"word": "inhale", "weight": 0.8},
+      {"word": "exhale", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Defensive micro-postures",
+    "keywords": [
+      {"word": "defensive", "weight": 1.0},
+      {"word": "posture", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Foot withdraws/ankle pulls under chair",
+    "keywords": [
+      {"word": "foot", "weight": 1.0},
+      {"word": "withdraw", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Parallel story lines don't align",
+    "keywords": [
+      {"word": "story", "weight": 1.0},
+      {"word": "inconsistent", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Sudden pause after sentence then rush to finish",
+    "keywords": [
+      {"word": "pause", "weight": 1.0},
+      {"word": "rush", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Over-grooming gestures",
+    "keywords": [
+      {"word": "adjust", "weight": 1.0},
+      {"word": "groom", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Too rigid body position",
+    "keywords": [
+      {"word": "rigid", "weight": 1.0},
+      {"word": "frozen", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Delay in starting to speak after a question",
+    "keywords": [
+      {"word": "delay", "weight": 1.0},
+      {"word": "hesitate", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Using qualifiers excessively",
+    "keywords": [
+      {"word": "honestly", "weight": 1.0},
+      {"word": "swear", "weight": 0.8},
+      {"word": "truth", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Mirrored posture breaks",
+    "keywords": [
+      {"word": "mirror", "weight": 1.0},
+      {"word": "break", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Hands clasped tightly or fingers interlocked",
+    "keywords": [
+      {"word": "hand", "weight": 1.0},
+      {"word": "clasp", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Shadowing your question before answering",
+    "keywords": [
+      {"word": "repeat", "weight": 1.0},
+      {"word": "shadow", "weight": 0.8}
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Test Rule 1",
+    "keywords": [
+      {"word": "test", "weight": 1.0},
+      {"word": "keyword", "weight": 0.8}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Test Rule 2",
+    "keywords": [
+      {"word": "another", "weight": 1.0},
+      {"word": "test", "weight": 0.7}
+    ]
+  }
+]
